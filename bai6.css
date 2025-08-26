@@ -1,0 +1,26 @@
+.count-text-container {
+  margin: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.input-box {
+  width: 100%;
+  max-width: 400px;
+  height: 80px;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: none;
+  outline: none;
+}
+
+.input-box:focus {
+  border-color: #007bff;
+}
+
+p {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #333;
+}
